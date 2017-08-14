@@ -1,6 +1,7 @@
 In this file i describe the functions which are accessible if you include the zipper.php to your code
 
-**zfyl_zipper_mode_show_only**(_string_ $dir, _string_ $comparedate, _string_ $until_date, _string_ $skip_pathes)
+## zfyl_zipper_mode_show_only
+1. **zfyl_zipper_mode_show_only**(_string_ $dir, _string_ $comparedate, _string_ $until_date, _string_ $skip_pathes)
 
 ******Returns a formatted string which is an html table where the first column is the filepath the second is the date last modified.******
 
@@ -33,7 +34,8 @@ _Pattern in_ `$skip_pathes = "session;cache";`
 
 _Result:_ `/var/www/demo/index.php`
 
-**zfyl_zipper_mode_default**(_string_ $dir, _string_ $comparedate, _string_ $until_date, _string_ $skip_pathes)
+## zfyl_zipper_mode_default
+2. **zfyl_zipper_mode_default**(_string_ $dir, _string_ $comparedate, _string_ $until_date, _string_ $skip_pathes)
 
 ******Returns a string in which files which fall in the modification date range, separated by semi-colon******
 
@@ -46,4 +48,5 @@ Until date and time in format [`Y-m-d H:m:s`](example: 2017-08-14 18:08:35).
 * string $skip_pathes
 Semicolon separated Regex patterns to skip folders
 
-The same rules apply as to **zfyl_zipper_mode_show_only**
+The same rules apply as to **zfyl_zipper_mode_show_only**.
+
